@@ -1,0 +1,4 @@
+bin/
+.git/
+*.png
+!docs/*.png

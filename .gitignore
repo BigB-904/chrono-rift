@@ -1,0 +1,12 @@
+# Build output
+bin/
+*.o
+
+# F12 screenshots taken while playing
+/chrono-rift-*.png
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
